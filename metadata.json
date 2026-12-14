@@ -1,0 +1,6 @@
+{
+  "name": "Majelis Ilmu — Tanya Jawab Syar'i",
+  "description": "Aplikasi tanya jawab agama Islam berdasarkan Al-Qur'an dan As-Sunnah sesuai pemahaman salafush shalih dengan rujukan ilmiah terpercaya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
